@@ -4,7 +4,7 @@ from app.routes import doctors  # even if empty, must exist
 
 def create_app() -> FastAPI:
     app = FastAPI(title="Teblink API MVP")
-    app.include_router(doctors.router, prefix="/api", tags=["Doctors"])
+    app.include_router(doctors.router)
     return app
 
 app = create_app()

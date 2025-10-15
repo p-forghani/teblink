@@ -205,3 +205,22 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# macOS
+.DS_Store
+backend/.DS_Store
+backend/app/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Envs & local settings
+.venv/
+.env
+backend/.env
+
+# Editors
+.vscode/
+.idea/
